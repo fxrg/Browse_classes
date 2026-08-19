@@ -2,9 +2,7 @@ name: Check Sections Hourly
 
 on:
   schedule:
-    # يشتغل تلقائياً كل ساعة
-    - cron: '0 * * * *'
-  # يتيح لك تشغيله يدوياً بأي وقت للتجربة
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 jobs:
